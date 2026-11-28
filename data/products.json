@@ -1,0 +1,6 @@
+[
+  {"product_id": 1, "name": "Клавіатура", "price": 1200.50, "category": "Електроніка"},
+  {"product_id": 2, "name": "Миша", "price": 650.25, "category": "Електроніка"},
+  {"product_id": 3, "name": "Блокнот", "price": 95.00, "category": "Канцелярія"},
+  {"product_id": 4, "name": "Настільна лампа", "price": 850.25, "category": "Дім"}
+]

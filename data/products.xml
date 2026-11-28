@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <product_id>1</product_id><name>Клавіатура</name>
+    <price>1200.50</price><category>Електроніка</category>
+  </product>
+  <product>
+    <product_id>2</product_id><name>Миша</name>
+    <price>650.25</price><category>Електроніка</category>
+  </product>
+  <product>
+    <product_id>3</product_id><name>Блокнот</name>
+    <price>95.00</price><category>Канцелярія</category>
+  </product>
+  <product>
+    <product_id>4</product_id><name>Настільна лампа</name>
+    <price>850.25</price><category>Дім</category>
+  </product>
+</products>
